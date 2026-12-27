@@ -31,3 +31,4 @@ bin/
 
 .idea
 Command_Practice.iml
+*.class
